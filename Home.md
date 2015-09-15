@@ -1,8 +1,8 @@
 ### ==Welcome to the Study wiki!==
 
-[[test]]
+[[test]] //this is wiki page
 
-[go README.md](https://github.com/brodieroy/Study/blob/master/README.md)
+[go README.md](https://github.com/brodieroy/Study/blob/master/README.md) //this is git url page
 
 ```java
 class Test{
