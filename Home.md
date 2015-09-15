@@ -1,4 +1,4 @@
-### ==Welcome to the Study wiki!==
+==Welcome to the Study wiki!==
 
 [[test]] //this is wiki page
 
