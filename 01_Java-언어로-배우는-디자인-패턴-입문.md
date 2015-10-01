@@ -1,7 +1,7 @@
 ###<  Part 1 디자인 패턴과 친해지기  >
 
 ####Chapter 01 Iterator - 순서대로 지정해서 처리하기
-```
+```java
 * 목적 - 지정된 순서대로 list 를 순회한다.
 * 구성 - Iterator 는 지정된 순서 대로 Element 로 이루어진 list 를 순회한다.
 * 참고 - 한 번에 여러 개의 Iterator 을 만들 수 있다.
