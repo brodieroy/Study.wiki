@@ -1,15 +1,15 @@
-<  Part 1 디자인 패턴과 친해지기  >
+##<  Part 1 디자인 패턴과 친해지기  >
 
 
-Chapter 01 Iterator - 순서대로 지정해서 처리하기
+###Chapter 01 Iterator - 순서대로 지정해서 처리하기
 
-* 목적 - 지정된 순서대로 list 를 순회한다.
+####* 목적 - 지정된 순서대로 list 를 순회한다.
 
-* 구성 - Iterator 는 지정된 순서 대로 Element 로 이루어진 list 를 순회한다.
+####* 구성 - Iterator 는 지정된 순서 대로 Element 로 이루어진 list 를 순회한다.
 
-* 참고 - 한 번에 여러 개의 Iterator 을 만들 수 있다.
-         - Iterator 는 정방향 순회, 역방향 순회, 점프 등을 할 수 있다.
-         - Iterator 는 list 를 순회할 뿐이다. 순회와 동시에 반복작업을 수행하는 것은 Visitor 패턴이다.
+####* 참고 - 한 번에 여러 개의 Iterator 을 만들 수 있다.
+####         - Iterator 는 정방향 순회, 역방향 순회, 점프 등을 할 수 있다.
+####         - Iterator 는 list 를 순회할 뿐이다. 순회와 동시에 반복작업을 수행하는 것은 Visitor 패턴이다.
 
 
 Chapter 02 Adapter - 바꿔서 재이용하기
