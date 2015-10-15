@@ -1,4 +1,4 @@
-'''java
+```java
 public class Banner {
     private String string;
     public Banner(String string) {
@@ -11,4 +11,4 @@ public class Banner {
         System.out.println("*" + string + "*");
     }
 }
-'''
+```
