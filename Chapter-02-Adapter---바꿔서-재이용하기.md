@@ -1,5 +1,5 @@
-## 무작정 소스를 다운받아서 봅시다. A2, Q2, Sample1, Sample2 가 있더군요.
-## Sample1을 봅시다.
+## 1. 무작정 소스를 다운받아서 봅시다. A2, Q2, Sample1, Sample2 가 있더군요.
+## 2. Sample1을 봅시다.
 Banner.java
 ```java
 public class Banner {
@@ -40,18 +40,22 @@ public class PrintBanner extends Banner implements Print {
 }
 ```
 
-## 이제 이를 사용하는 Main.java(test code)를 봅시다.
+## 3. 이제 이를 사용하는 Main.java(test code)를 봅시다.
 ```Main.java
 public class Main {
     public static void main(String[] args) {
-        Print p = new PrintBanner("Hello");
-        p.printWeak();
-        p.printStrong();
+        Print p = new PrintBanner("Hello");  //hello를 set하고있습니다.
+        p.printWeak();                       // printWeak를 호출하네요 showWithParen을 호출하겠죠?
+        p.printStrong();                     //여긴 *를 호출해서 결국 str의 옆에 ( 와 *를 붙일거라는 예상이 듭니다.
     }
+//결과는? 
 }
 ```
-
-
+```java
+result
+(Hello)
+*Hello*
+```
 
 
 
