@@ -8,7 +8,8 @@
          - Iterator 는 정방향 순회, 역방향 순회, 점프 등을 할 수 있다.
          - Iterator 는 list 를 순회할 뿐이다. 순회와 동시에 반복작업을 수행하는 것은 Visitor 패턴이다.
 ```
-
+###들어가기에 앞서 UML의 사용법
+![UML사용법][https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UMLExplain.png]
 [[Chapter 02 Adapter - 바꿔서 재이용하기]]
 
 * 목적 - 이미 존재하는 클래스를 이용하여 새로운 API 를 제공한다.
