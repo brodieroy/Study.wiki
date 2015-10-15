@@ -51,8 +51,8 @@ public class Main {
 //결과는? 
 }
 ```
+###result
 ```java
-result
 (Hello)
 *Hello*
 ```
