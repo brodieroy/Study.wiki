@@ -41,7 +41,8 @@ public class PrintBanner extends Banner implements Print {
 ```
 
 ## 3. 이제 이를 사용하는 Main.java(test code)를 봅시다.
-```Main.java
+```java
+Main.java
 public class Main {
     public static void main(String[] args) {
         Print p = new PrintBanner("Hello");  //hello를 set하고있습니다.
