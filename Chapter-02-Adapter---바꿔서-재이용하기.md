@@ -58,6 +58,8 @@ public class Main {
 *Hello*
 ```
 
+### 여기까지의 그림을 한번 UML로 그려봅시다.
+![Sample1 UML](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/Sample1UML.png)
 
 
 
