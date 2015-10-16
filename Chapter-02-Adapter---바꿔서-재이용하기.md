@@ -61,6 +61,11 @@ public class Main {
 ### 여기까지의 그림을 한번 UML로 그려봅시다.
 ![Sample1 UML](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/Sample1UML.png)
 
+## 여기까지 하고 책을 읽어보니
+* Adapter패턴은 Wrapper패턴으로 불리기도 함.
+* Adapter패턴에는 두가지 종류가 있음
+--** 클래스에 의한 Adapter 패턴( 상속을 사용한 Adapter 패턴 )--
+** 인스턴스에 의한 Adapter 패턴 ( 위임을 사용한 Adapter 패턴 )
 
 
 
