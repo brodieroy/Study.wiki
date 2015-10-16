@@ -1,5 +1,9 @@
 ==Welcome to the Study wiki!==
 
+2015-09-30
+##[[01_Java 언어로 배우는 디자인 패턴 입문]]
+
+
 [[test]] //this is wiki page
 
 [go README.md](https://github.com/brodieroy/Study/blob/master/README.md) //this is git url page
@@ -12,5 +16,4 @@ class Test{
 }
 ```
 
-2015-09-30
-##[[01_Java 언어로 배우는 디자인 패턴 입문]]
+
