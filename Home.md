@@ -3,16 +3,13 @@
 2015-09-30
 ##[[01_Java 언어로 배우는 디자인 패턴 입문]]
 
----
--이하 하단은 test를 위한 공간입니다.-
----
-* git desktop download https://desktop.github.com/
 
+-이하 하단은 test를 위한 공간입니다.
+
+* git desktop download https://desktop.github.com
 * haroopad download http://pad.haroopress.com/user.html
----
 
 [[test]] //this is wiki page
-
 [go README.md](https://github.com/brodieroy/Study/blob/master/README.md) //this is git url page
 
 ```java
