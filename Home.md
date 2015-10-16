@@ -5,7 +5,7 @@
 
 
 -이하 하단은 test를 위한 공간입니다.-
-### git desktop download https://desktop.github.com/
+* git desktop download https://desktop.github.com/
 [[test]] //this is wiki page
 
 [go README.md](https://github.com/brodieroy/Study/blob/master/README.md) //this is git url page
