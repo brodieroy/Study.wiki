@@ -81,3 +81,7 @@ public class Main {
   
 UML설명
 ![03_TempleteMEthod pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%20TempleteMethod%20Pattern.png)
+
+위그림에서 중요한 사항은 추상메소드가 어떻게 호출되는지를 알수있지만, 어떤 처리가 수행되는지느 알수없습니다.
+
+결론 : 상위 클래스에서 처리 뼈대를 결정하고, 하위 클래스에서 그 구체적인 내용을 결정하는 디자인 패턴을 *Template Method 패턴* 이라고 부릅니다.
