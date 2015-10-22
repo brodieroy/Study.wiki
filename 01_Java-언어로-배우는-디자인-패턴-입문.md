@@ -11,6 +11,7 @@
 ###들어가기에 앞서 UML의 사용법
 ![UML사용법](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UMLExplain.png)
 
+
 [[Chapter 02 Adapter - 바꿔서 재이용하기]]
 
 * 목적 - 이미 존재하는 클래스를 이용하여 새로운 API 를 제공한다.
@@ -18,6 +19,8 @@
 
 * 구성 - Adapter 는 Adaptee 를 상속하거나 이용(has)하여 새로운 API(methods) 를 제공한다.
 
+#####나온질문
+![인터페이스 사용이유](http://okky.kr/article/161248 )
 
 
 < Part 2 하위 클래스에게 위임하기 >
