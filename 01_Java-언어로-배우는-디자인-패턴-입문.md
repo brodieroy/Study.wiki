@@ -23,8 +23,6 @@
 ![인터페이스 사용이유](http://okky.kr/article/161248 )
 [http://okky.kr/article/161248 인터페이스 사용이유]
 
-####나온용어
-LSP(The Liskov Substitution Principle) : "상위 클래스형의 변수에 하위 클래스으 ㅣ어떠한 인스턴스를 대입해도 제대로 작동할수있도록 한다.
 
 < Part 2 하위 클래스에게 위임하기 >
 
@@ -35,7 +33,8 @@ LSP(The Liskov Substitution Principle) : "상위 클래스형의 변수에 하�
 
 * 구성 - abstract SuperClass 는 외부에서 이용할 template methods 를 정의해 두고, SubClass 에서 methods 를 실제로
             구현한다.
-
+####나온용어
+LSP(The Liskov Substitution Principle) : "상위 클래스형의 변수에 하위 클래스으 ㅣ어떠한 인스턴스를 대입해도 제대로 작동할수있도록 한다.
 
 
 Chapter 04 Factory Method - 하위 클래스에서 인스턴스 만들기
