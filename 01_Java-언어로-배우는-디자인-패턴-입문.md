@@ -23,7 +23,7 @@
 < Part 2 하위 클래스에게 위임하기 >
 
 
-Chapter 03 Template Method - 하위 클래스에서 구체적으로 처리하기
+[[Chapter 03 Template Method - 하위 클래스에서 구체적으로 처리하기]]
 
 * 목적 - 비슷한 기능을 하는 클래스들을 하나의 SuperClass 로 묶어서 logic 을 공통화한다.
 
