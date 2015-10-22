@@ -37,7 +37,7 @@
 LSP(The Liskov Substitution Principle) : "상위 클래스형의 변수에 하위 클래스으 ㅣ어떠한 인스턴스를 대입해도 제대로 작동할수있도록 한다.
 
 
-Chapter 04 Factory Method - 하위 클래스에서 인스턴스 만들기
+[[Chapter 04 Factory Method - 하위 클래스에서 인스턴스 만들기]]
 
 * 목적 - 인스턴스를 생성하는 공장 역할인 ConcreteFactory 를 여러 개 만들어, 공통적인 작업을 수행한다.
 
