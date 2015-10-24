@@ -1,7 +1,7 @@
 ## 1. 무작정 소스를 다운받아서 봅시다. A2, Sample 가 있더군요.
 ## 2. Sample2을 봅시다.
 Factory.java
-```java
+```
 package FactoryMethod.Sample.framework;
 
 public abstract class Factory {
