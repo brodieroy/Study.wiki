@@ -6,7 +6,7 @@
 extends, implements 
  
 example code
-![1](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%841.png)
+![UML관계1](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%841.png)
 
 1.association(연관관계)
 1.클래스로 생성된 객체간의 연관관계. 다른 클래스의 변수나 매서드 혹은 객체를 참조  표현하고자 할 경우 role name을 사용한다. 가리키는 방법은 양방향과 단방향이 있다.
@@ -15,7 +15,8 @@ A와 D의 관계는 "association" 이다.
     D 의 life cycle과 A의 life cycle은 서로 연관이 없다.
    aggregation 과 차이는 A class 가 D 의 instance를 가질 수도 있고 안 가질 수도 있다는 것이다.
   A class를 사용하는 곳에서 "setValue()" method를 사용할 수도 안 할 수도 있기 때문에 A와 D는 association 관계에 있지만, aggregation 관계는 아닌 것이다.
-3. (TODO:그림인데 그냥 일직선이다.)
+3.![UML관계2](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%842.png)
+
 
  
 
