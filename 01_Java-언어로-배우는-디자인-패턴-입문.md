@@ -53,7 +53,7 @@ LSP(The Liskov Substitution Principle) : "상위 클래스형의 변수에 하�
 < Part 3 인스턴스 만들기 >
 
 
-Chapter 05 Singleton - 인스턴스를 한 개만 만들기
+[[Chapter 05 Singleton - 인스턴스를 한 개만 만들기]]
 
 * 목적 - 클래스가 단 하나의 인스턴스만을 갖도록 한다.
 
