@@ -67,7 +67,7 @@ public class TicketMaker {
 }
 ```
 
-#### Question2. 인스턴스의 수가 3개로 한정되어있는 Triple를 만드세요.
+##### Question2. 인스턴스의 수가 3개로 한정되어있는 Triple를 만드세요.
 Triple.java
 ```java
 public class Triple {
@@ -100,6 +100,22 @@ public class Main {
             System.out.println(i + ":" + triple);
         }
         System.out.println("End.");
+    }
+}
+```
+
+##### Question3. below source? ...?
+```java
+public class Singleton {
+    private static Singleton singleton = null;
+    private Singleton() {
+        System.out.println("This is Singleton Default constructor");
+    }
+    public static Singleton getInstance() {
+        if (singleton == null) {
+            singleton = new Singleton();
+        }
+        return singleton;
     }
 }
 ```
