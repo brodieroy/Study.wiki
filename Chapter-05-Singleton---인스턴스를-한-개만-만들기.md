@@ -29,3 +29,7 @@ public class Main {
     }
 }
 ```
+
+### Singleton pattern의 클래스 다이어그램을 봅시다.
+!(UML Singleton pattern)[https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML_singleton_pattern.png]
+
