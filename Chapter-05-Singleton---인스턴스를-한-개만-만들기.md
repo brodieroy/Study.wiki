@@ -33,3 +33,73 @@ public class Main {
 ### Singleton pattern의 클래스 다이어그램을 봅시다.
 ![UML Singleton pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML_singleton_pattern.png)
 
+#### 다음의 패턴은 인스턴스가 하나인경우가 많습니다.
+* Abstract Factory 패턴(Chapter08)
+* Builder 패턴(Chapter07)
+* Facede 패턴(Chapter15)
+* Prototype 패턴(Chapter06)
+
+#### 연습문제
+##### Question 1. TicketMaker클래스를 Singleton으로 만들어보자
+TicketMaker.java
+```java
+public class TicketMaker {
+    private int ticket = 1000;
+    public int getNextTicketNumber() {
+        return ticket++;
+    }
+}
+```
+##### Answer 1. 
+TicketMaker.java
+```java
+public class TicketMaker {
+    private int ticket = 1000;
+    private static TicketMaker singleton = new TicketMaker();       
+    private TicketMaker() {                                         
+    }                                                               
+    public static TicketMaker getInstance() {                       
+        return singleton;                                           
+    }                                                               
+    public synchronized int getNextTicketNumber() {                 
+        return ticket++;
+    }
+}
+```
+
+#### Question2. 인스턴스의 수가 3개로 한정되어있는 Triple를 만드세요.
+Triple.java
+```java
+public class Triple {
+    private static Triple[] triple = new Triple[]{
+        new Triple(0),
+        new Triple(1),
+        new Triple(2),
+    };
+    private int id;
+    private Triple(int id) {                                 
+        System.out.println("The instance " + id + " is created.");
+        this.id = id;
+    }
+    public static Triple getInstance(int id) {
+        return triple[id];
+    }
+    public String toString() {
+        return "[Triple id=" + id + "]";
+    }
+}
+```
+
+Main.java
+```java
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Start.");
+        for (int i = 0; i < 9; i++) {
+            Triple triple = Triple.getInstance(i % 3);
+            System.out.println(i + ":" + triple);
+        }
+        System.out.println("End.");
+    }
+}
+```
