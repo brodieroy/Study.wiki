@@ -1,7 +1,7 @@
 #####Has a 관계 
 1. 객체가 자신의 클래스 타입이 아닌 객체를 포함하는 구조 (포함관계)
 2. Aggregation Relation : 포함하는 객체와 포함되는 객체의 수명이 다른 경우 - 지역(메서드에서 생성)
-3. Composition Relation : 포함하는 객체와 포함되는 객체의 수명이 같은 경우 - 멤버(메서드에서 생성)  
+3.. Composition Relation : 포함하는 객체와 포함되는 객체의 수명이 같은 경우 - 멤버(메서드에서 생성)  
 #####Is a 관계 : 상속관계 extends, implements 
  
 ######example code
