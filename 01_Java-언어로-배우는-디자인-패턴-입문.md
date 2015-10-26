@@ -10,7 +10,7 @@
 ```
 ###들어가기에 앞서 UML의 사용법
 ![UML사용법](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UMLExplain.png)
-### [[UML-클래스간 관계(association, composition, aggregation, dependency)]]
+### [[(U) UML-클래스간 관계(association, composition, aggregation, dependency)]]
 
 [[Chapter 02 Adapter - 바꿔서 재이용하기]]
 
