@@ -1,12 +1,12 @@
-*Has a 관계 
- 객체가 자신의 클래스 타입이 아닌 객체를 포함하는 구조 (포함관계)  
- Aggregation Relation : 포함하는 객체와 포함되는 객체의 수명이 다른 경우 - 지역(메서드에서 생성)
- Composition Relation : 포함하는 객체와 포함되는 객체의 수명이 같은 경우 - 멤버(메서드에서 생성)  
-*Is a 관계 : 상속관계
-extends, implements 
+#####Has a 관계 
+객체가 자신의 클래스 타입이 아닌 객체를 포함하는 구조 (포함관계)
+Aggregation Relation : 포함하는 객체와 포함되는 객체의 수명이 다른 경우 - 지역(메서드에서 생성)
+Composition Relation : 포함하는 객체와 포함되는 객체의 수명이 같은 경우 - 멤버(메서드에서 생성)  
+#####Is a 관계 : 상속관계 extends, implements 
  
-example code
+######example code
 ![UML관계1](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%841.png)
+
 
 1.association(연관관계)
 1.클래스로 생성된 객체간의 연관관계. 다른 클래스의 변수나 매서드 혹은 객체를 참조  표현하고자 할 경우 role name을 사용한다. 가리키는 방법은 양방향과 단방향이 있다.
