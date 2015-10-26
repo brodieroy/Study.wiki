@@ -62,7 +62,7 @@ LSP(The Liskov Substitution Principle) : "상위 클래스형의 변수에 하�
 * 참고 - Singleton 패턴은 멀티쓰레드 환경에서 제대로 동작하도록 만드는 것이 중요하다.
 
 
-Chapter 06 Prototype - 복사해서 인스턴스 만들기
+[[Chapter 06 Prototype - 복사해서 인스턴스 만들기]]
 
 * 목적 - 클래스명을 직접 사용하지 않고 인스턴스를 생성하고자 할 때 사용한다.
             ① 일일이 클래스를 만들기에는 종류가 너무 다양할 때
