@@ -27,17 +27,20 @@ A와 D의 관계는 "association" 이다.
 A와 B 의 관계는 composition 이다.
 B의 instance는 A와 life cycle을 같이 하고 있기 때문이다.
 .
-(TODO:선분과 속이 찬 마름모로 표현)
+4.선분과 속이 찬 마름모로 표현
+![UML관계3](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%841.png3)
+
 
 1-3. aggregation(집합연관관계)
  
-두 클래스간의 부분 - 전체 관계
-라이프 사이클 독립적.
-has a 관계
-ex)
+1.두 클래스간의 부분 - 전체 관계
+2.라이프 사이클 독립적.
+3.has a 관계
+4.ex)
 A와 C의 관계는 aggregation 이다.   
  C 의 instance는 외부에서 만들어지기 때문에 A 의 life cycle와 전혀 상관이 없다.
-선분과 속이 빈 마름모로 사용
+5.선분과 속이 빈 마름모로 사용
+![UML관계4](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%844.png)
 
 2. dependency(의존관계)
  
@@ -47,14 +50,17 @@ A와 C의 관계는 aggregation 이다.
 4.ex)
 association 과 dependency 를 구분하는 기준은 instance의 reference가 유지 되느냐 여부이다.
    E의 instance는 isDependency method 내부에서 사용하고 바로 소멸되기 때문에 이 경우는 dependency 인 것이다.
-5.(TODO: 점선과 화살표로 표시)
+5.점선과 화살표로 표시
+![UML관계5](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%845.png)
+
 
 3. realization(실체화, 권력화)
  
-인터페이스와 실제 구현된 클래스간의 관계
-(TODO: 한쪽은 선 한쪽은(interface)는 동그라미
+1.인터페이스와 실제 구현된 클래스간의 관계
+![UML관계6](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%846.png)
 
 4. generalization(일반화)
  
 1.여러 클래스가 가진 공통적인 특징을 추출하여 클래스를 일반화 시키는 의미이며 클래스간의 관계는반드시 is a관계여야 한다. 즉 상속을 의미한다
 2.실선과 화살표로 표시
+![UML관계7](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%847.png)
