@@ -118,3 +118,6 @@ public class UnderlinePen implements Product {
 이패턴의 사용이유: 1. 종류가 너무 많아서 클래스로 정리할 수 없는 경우
                   2. 클래스로부터 인스턴스 생성이 어려운경우?(마우스로 도형을 복사할때 사용한다. 클래스로 부터의 생성이라면 인자등을 생성자를 통해서 주입해줘야 할것이다. 내의견)
                   3. framework와 생성하는 인스턴스를 분리하고 싶은경우
+
+UML설명
+![UML_prototype_pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML_prototype_pattern.png)
