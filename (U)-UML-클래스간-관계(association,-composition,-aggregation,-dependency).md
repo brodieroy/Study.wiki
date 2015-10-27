@@ -28,7 +28,7 @@ A와 D의 관계는 "association" 이다.
 A와 B 의 관계는 composition 이다.
 B의 instance는 A와 life cycle을 같이 하고 있기 때문이다.
 4. 선분과 속이 찬 마름모로 표현
-![UML관계3](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%841.png3)
+![UML관계3](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML%EA%B4%80%EA%B3%843.png)
 
 
 #####1-3. aggregation(집합연관관계)
