@@ -115,9 +115,10 @@ public class UnderlinePen implements Product {
 설명 : Manager의 소스안에 클래스의 이름을 쓰면 그 클래스와 밀접한 관계가 생깁니다.
       MessageBox안에서는 clone()를 하는데 Product로 cast하는것을 볼수있다. clone는 자신의 클래스(혹은 하위클래스)에서만 호출할 수 있기 때문에 다른 클래스의 요청으로 복제하는 경우에는 create Clone과 같은 다른 메소드를 이용해서 clone을 기술할 필요가 있습니다.
       
-이패턴의 사용이유: 1. 종류가 너무 많아서 클래스로 정리할 수 없는 경우
-                  2. 클래스로부터 인스턴스 생성이 어려운경우?(마우스로 도형을 복사할때 사용한다. 클래스로 부터의 생성이라면 인자등을 생성자를 통해서 주입해줘야 할것이다. 내의견)
-                  3. framework와 생성하는 인스턴스를 분리하고 싶은경우
+이패턴의 사용이유:
+* 1. 종류가 너무 많아서 클래스로 정리할 수 없는 경우
+* 2. 클래스로부터 인스턴스 생성이 어려운경우?(마우스로 도형을 복사할때 사용한다. 클래스로 부터의 생성이라면 인자등을 생성자를 통해서 주입해줘야 할것이다. 내의견)
+* 3. framework와 생성하는 인스턴스를 분리하고 싶은경우
 
 UML설명
 ![UML_prototype_pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML_prototype_pattern.png)
