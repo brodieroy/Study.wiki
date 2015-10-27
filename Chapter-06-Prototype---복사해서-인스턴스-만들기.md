@@ -123,3 +123,5 @@ public class UnderlinePen implements Product {
 UML설명
 ![UML_prototype_pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML_prototype_pattern.png)
 
+##### clone는 피상적인 복사입니다.
+field-for-field copy 입니다. "피상적인 복사"(shallow copy) 라서 배열등을 복사할때는 clone의 override가 필요합니다. (super.clone()의 호출은 잊지 맙시다 ^^;)
