@@ -144,3 +144,82 @@ public class Main {
 * Director는 Builder밖에 모른다. 그래서 Builder의 하위 클래스는 언제든지 교체가 가능하다.
 
 #### 이장에서는 "구조를 가진 인스턴스를 쌓아 올리는 Builder패턴에 대해서 배웠습니다. 쌓아 올리는 과정의 상세한 사항은 Director역할에 의해 감추어 집니다."
+
+##### TODO: 문제들
+2. title는 한번만 찍어보도록 해봅시다.
+3. 또다른 하위클래스를 만들어봅시다.
+
+```java
+    public void makeTitle(String title) {
+        if (!initialized) {
+            buildTitle(title);
+            initialized = true;
+        }
+    }
+    public void makeString(String str) {
+        if (initialized) {
+            buildString(str);
+        }
+    }
+    public void makeItems(String[] items) {
+        if (initialized) {
+            buildItems(items);
+        }
+    }
+    public void close() {
+        if (initialized) {
+            buildDone();
+        }
+    }
+```
+FrameBuilder
+```java
+import javax.swing.*;
+import java.awt.event.*;
+import java.awt.*;
+
+public class FrameBuilder extends Builder implements ActionListener {
+    private JFrame frame = new JFrame();
+    private Box box = new Box(BoxLayout.Y_AXIS);
+    public void makeTitle(String title) {
+        frame.setTitle(title);
+    }
+    public void makeString(String str) {
+        box.add(new JLabel(str));
+    }
+    public void makeItems(String[] items) {
+        Box innerbox = new Box(BoxLayout.Y_AXIS);
+        for (int i = 0; i < items.length; i++) {
+            JButton button = new JButton(items[i]);
+            button.addActionListener(this);
+            innerbox.add(button);
+        }
+        box.add(innerbox);
+    }
+    public void close() {
+        frame.getContentPane().add(box);
+        frame.pack();
+        frame.addWindowListener(new WindowAdapter() {
+            public void windowClosing(WindowEvent e) {
+                System.exit(0);
+            }
+        });
+    }
+    public JFrame getResult() {
+        return frame;
+    }
+    public void actionPerformed(ActionEvent e) {
+        System.out.println(e.getActionCommand());
+    }
+}
+//사용시
+public class Main {
+    public static void main(String[] args) {
+        FrameBuilder framebuilder = new FrameBuilder();
+        Director director = new Director(framebuilder);
+        director.construct();
+        JFrame frame = framebuilder.getResult();
+        frame.setVisible(true);
+    }
+}
+```
