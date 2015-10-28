@@ -135,4 +135,4 @@ public class Main {
 ![UML_Builder_Pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML_Builder_Pattern.png)
 
 ##### 설명
-* Builder Pattern에서는 Director이 Builder의 역할을 제어합니다. 하지만 [https://github.com/brodieroy/Study/wiki/Chapter-03-Template-Method---%ED%95%98%EC%9C%84-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%97%90%EC%84%9C-%EA%B5%AC%EC%B2%B4%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0]
+* Builder Pattern에서는 Director이 Builder의 역할을 제어합니다. 하지만 [[Chapter 03 Template Method 하위 클래스에서 구체적으로 처리하기]] 여기에서는 상위 클래스가 하위클래스를 제어합니다.
