@@ -4,9 +4,9 @@
 Builder.java
 ```java
 public abstract class Builder {
-    public abstract void makeTitle(String title);
-    public abstract void makeString(String str);
-    public abstract void makeItems(String[] items);
+    public abstract void makeTitle(String title);  //buildPart1
+    public abstract void makeString(String str);   //buildPart2
+    public abstract void makeItems(String[] items);//buildPart3
     public abstract void close();
 }
 ```
@@ -136,3 +136,11 @@ public class Main {
 
 ##### 설명
 * Builder Pattern에서는 Director이 Builder의 역할을 제어합니다. 하지만 [[Chapter 03 Template Method|Chapter 03 Template Method - 하위 클래스에서 구체적으로 처리하기]] 에서는 상위 클래스가 하위클래스를 제어합니다.
+* Builder(건축자)
+* ConcreteBuilder(구체적인 건축자)
+* Director(감독자)
+##### 누가 무엇을알고 있을까? 
+* Main(Client)는 Director클래스의 construct메소드만을 알고있습니다. 즉, Builder 클래스의 메소드는 모릅니다.
+* Director는 Builder밖에 모른다. 그래서 Builder의 하위 클래스는 언제든지 교체가 가능하다.
+
+#### 이장에서는 "구조를 가진 인스턴스를 쌓아 올리는 Builder패턴에 대해서 배웠습니다. 쌓아 올리는 과정의 상세한 사항은 Director역할에 의해 감추어 집니다."
