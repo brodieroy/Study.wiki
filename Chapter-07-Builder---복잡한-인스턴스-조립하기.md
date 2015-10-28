@@ -130,3 +130,6 @@ public class Main {
     }
 }
 ```
+
+### UML을 통한 확인
+![UML_Builder_Pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML_Builder_Pattern.png)
