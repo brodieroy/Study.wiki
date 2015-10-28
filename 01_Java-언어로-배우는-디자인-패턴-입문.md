@@ -77,13 +77,13 @@ LSP(The Liskov Substitution Principle) : "상위 클래스형의 변수에 하�
          - clone() 메소드는 deep copy 가 아닌 shallow copy 를 수행한다.
 
 
-Chapter 07 Builder - 복잡한 인스턴스 조립하기
+[[Chapter 07 Builder - 복잡한 인스턴스 조립하기]]
 
 * 목적 - 인스턴스들을 조립하여 하나의 복잡한 구조를 만든다.
 
 * 구성 - abstract Builder 가 복잡한 인스턴스를 생성하는 과정은 Builder 을 호출하는 Director 클래스에 의해 감추어 진다.
-            외부에 노출되는 Director 클래스는 단순한 메소드만을 가진다.
-            Builder 클래스의 구체적인 기능은 ConcreteBuilder 클래스에 의해 구현된다.
+        외부에 노출되는 Director 클래스는 단순한 메소드만을 가진다.
+        Builder 클래스의 구체적인 기능은 ConcreteBuilder 클래스에 의해 구현된다.
 
 
 Chapter 08 Abstarct Factory - 관련 부품을 조합해서 제품 만들기
