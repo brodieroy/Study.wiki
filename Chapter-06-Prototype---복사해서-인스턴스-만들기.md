@@ -125,3 +125,5 @@ UML설명
 
 ##### clone는 피상적인 복사입니다.
 field-for-field copy 입니다. "피상적인 복사"(shallow copy) 라서 배열등을 복사할때는 clone의 override가 필요합니다. (super.clone()의 호출은 잊지 맙시다 ^^;)
+
+### 이상 "클래스로부터 인스턴슬르 만드는 것이 아니고, 인스턴스에서 새로운 인스턴스를 만드는 Protytype 패턴에 대해 배웠습니다.
