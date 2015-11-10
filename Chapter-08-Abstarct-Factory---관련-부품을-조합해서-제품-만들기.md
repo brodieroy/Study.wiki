@@ -4,7 +4,7 @@
 
 ###소스는 준비중
 
-### UML 그림(나중에 그림 제거)
+### UML 그림(나중에 그림 제거) - 출처 참고
 ![UML_AbstractFactory_Pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML_AbstractFactory_Pattern.png)
 
 ### 마무리
