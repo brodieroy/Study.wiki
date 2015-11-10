@@ -196,4 +196,4 @@ public class Main {
 ```
 
 ###UML표현
-
+![UML_strategy_pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/10_strategy_pattern.png)
