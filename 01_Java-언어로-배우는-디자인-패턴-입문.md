@@ -119,7 +119,7 @@ Chapter 08 Abstarct Factory - 관련 부품을 조합해서 제품 만들기
             ② 기능 구현(추상 메소드의 overriding 을 통한 클래스 구체화)
 
 
-Chapter 10 Strategy - 알고리즘을 모두 바꾸기
+[[Chapter 10 Strategy - 알고리즘을 모두 바꾸기]]
 
 * 목적 - 하나의 클래스에서 여러 가지 알고리즘을 동적으로 교체하며 사용한다.
 
