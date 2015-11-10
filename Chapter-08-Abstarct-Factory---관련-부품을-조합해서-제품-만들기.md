@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/UML_AbstractFactory_Pattern.png
