@@ -197,3 +197,10 @@ public class Main {
 
 ###UML표현
 ![UML_strategy_pattern](https://raw.githubusercontent.com/brodieroy/brodieroy.github.com/master/images/10_strategy_pattern.png)
+
+###정리
+* 보통은 프로그래밍을 할 때 메소드 내부에 동화된 형태로 알고리즘을 구현하기 쉽습니다.
+* 위임을 사용하고있다, 느슨한연결이다, API를 변경하지 않는 선에서 교체가 용이하다
+* 실행중에 교체도가능하다(메모리, 속도, 환경 등)
+* 같은 strategy를이용하여 검증이 가능하다(쓰래드? 도 될까?
+
