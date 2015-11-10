@@ -86,7 +86,7 @@ LSP(The Liskov Substitution Principle) : "상위 클래스형의 변수에 하�
         Builder 클래스의 구체적인 기능은 ConcreteBuilder 클래스에 의해 구현된다.
 
 
-Chapter 08 Abstarct Factory - 관련 부품을 조합해서 제품 만들기
+[[Chapter 08 Abstarct Factory - 관련 부품을 조합해서 제품 만들기]]
 
 * 목적 - 여러 가지 제품을 생성, 조립하는 비슷한 공장들을 하나의 SuperClass 로 묶는다.
 
