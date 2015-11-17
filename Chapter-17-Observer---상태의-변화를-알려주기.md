@@ -1,5 +1,9 @@
 ## 1. 무작정 소스를 다운받아서 봅시다. A2, Q2, Sample1, Sample2 가 있더군요.
 ## 2. Sample1을 봅시다.
+###참고 
+* In the first of two experiments, "distance" between experimenter and subject
+
+
 Observer.java
 ```java
 public interface Observer {
