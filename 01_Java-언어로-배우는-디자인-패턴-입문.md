@@ -217,7 +217,7 @@ Chapter 16 Mediator - 중개인을 통해서 처리하기
 < Part 8 상태를 관리하기 >
 
 
-Chapter 17 Observer - 상태의 변화를 알려주기
+[[Chapter 17 Observer - 상태의 변화를 알려주기]]
 
 * 목적 - 상태에 변화가 생겼을 때 이를 즉각적으로 전달받아 프로그램에 상대변화를 반영한다.
 
