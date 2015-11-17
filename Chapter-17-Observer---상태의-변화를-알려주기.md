@@ -1,7 +1,15 @@
 ## 1. 무작정 소스를 다운받아서 봅시다. A2, Q2, Sample1, Sample2 가 있더군요.
 ## 2. Sample1을 봅시다.
 ###참고 
-* In the first of two experiments, "distance" between experimenter and subject
+#### In the first of two experiments, "distance" between experimenter and subject
+#### 실험자 , 피실험자
+
+####교환가능성의 등장 정리
+##### 추상클래스나 인터페이스를 사용해서 구상클래스로부터 추상 메소드를 분리한다.
+##### 인수로 인스턴스를 전달할 때, 필드에서 인스턴스를 저장할 때에는 구상클래스의 형태로 하지 않고 추상 클래스나 인터페이스의 형태로 해 둔다.
+
+### obsrver은 관찰자 이지만 " 전달" 되는것을 수동적으로 기다리고 있습니다. Publish-Subscribe 패턴이라고도 합니다.
+### MVC에서  하나의 Model에 복수의 View가 대응하고있습니다. 
 
 
 Observer.java
