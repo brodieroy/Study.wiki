@@ -6,5 +6,6 @@
 2) 책에서는 iptime공유기를 이용한 방법을 설명하고 있다.
 3) Ajax? index.html파일을 서버에서 실행시켜야한다. 서버는 뭘로 해야하나? 
 3.1) 서버로 tomcat를 설치 with eclipse  http://dkatlf900.tistory.com/67
+3.2) 여기에 무료 host있음               https://www.youtube.com/watch?v=omcUU2Y6E_M 
 
 
