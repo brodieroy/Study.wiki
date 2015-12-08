@@ -1,0 +1,10 @@
+1. 준비
+1) 소스준비 : http://cafe.naver.com/lbopub
+
+2. 09장 서버연동
+1) 하이브리드 앱은 로컬에 애플리케이션의 화면과 동작을 관할하는 소스를 가지고 있는 것이 일반적이다.
+2) 책에서는 iptime공유기를 이용한 방법을 설명하고 있다.
+3) Ajax? index.html파일을 서버에서 실행시켜야한다. 서버는 뭘로 해야하나? 
+3.1) 서버로 tomcat를 설치 with eclipse  http://dkatlf900.tistory.com/67
+
+
