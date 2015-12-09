@@ -8,6 +8,21 @@
 3.1) 서버로 tomcat를 설치 with eclipse  http://dkatlf900.tistory.com/67
 3.2) 여기에 무료 host있음               https://www.youtube.com/watch?v=omcUU2Y6E_M 
 https://drive.google.com/drive/my-drive
+4)제니모션
+
+2015년 12월 09일 day3내용
+책 : 웹엡 하이브리드 기초부터 배포까지
+내용 : 9장이후의 내용을 위한 클라이언트단설치(제니모션,핸드폰,로컬) 
+ 
+아래 블로그를 보고
+ ■제니모션 한글화 하는 방법
+ 전까지만 해보시면됩니다.
+최종 가상 핸드폰에서 brower실행하여 구글검색까지
+ 해보면 아주 재미있을듯합니다.
+
+맥환경 : http://pmemyo.tistory.com/341
+윈도우환경 : https://www.google.co.kr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=10&cad=rja&uact=8&ved=0ahUKEwix6LHO6s7JAhVoGKYKHYT6ApkQFghWMAk&url=http%3A%2F%2Fseeit.kr%2F1609&usg=AFQjCNEcLetc1lVESmY91wCWI7FR5bS0jA
+
 
 
 
