@@ -25,6 +25,7 @@ https://drive.google.com/drive/my-drive
 
 -----------------------------------------------------------
 1. googledrive는 url을 다르게 변경해서 제공해주는것 같다.
+--> http://gdriv.es/onlinestudy2 폴더를 상위를 지정해서 하니까 된다.
 2. ftp://redredtokki.dothome.co.kr/ 이걸로 만들었다. https://dothome.co.kr/web/free/complete.php 여기에서 
 3. github가 가장 편하다. 현재로선...
 
