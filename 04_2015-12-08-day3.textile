@@ -23,6 +23,9 @@ https://drive.google.com/drive/my-drive
 맥환경 : http://pmemyo.tistory.com/341
 윈도우환경 : https://www.google.co.kr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=10&cad=rja&uact=8&ved=0ahUKEwix6LHO6s7JAhVoGKYKHYT6ApkQFghWMAk&url=http%3A%2F%2Fseeit.kr%2F1609&usg=AFQjCNEcLetc1lVESmY91wCWI7FR5bS0jA
 
-
+-----------------------------------------------------------
+1. googledrive는 url을 다르게 변경해서 제공해주는것 같다.
+2. ftp://redredtokki.dothome.co.kr/ 이걸로 만들었다. https://dothome.co.kr/web/free/complete.php 여기에서 
+3. github가 가장 편하다. 현재로선...
 
 
