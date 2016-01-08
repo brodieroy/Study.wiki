@@ -1,6 +1,6 @@
 ### 생활영어
 Biting your nails is a bad habit. 
-손톱 깨무는 것은 좋은 버릇이 아니에요.
+/손톱 깨무는 것은 좋은 버릇이 아니에요.
 
 bouncing a leg
 다리 떨다.
