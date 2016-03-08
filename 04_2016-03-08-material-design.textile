@@ -12,5 +12,5 @@ material design을 하기로함. 이뻐보여서.
 -------------------------------------------------------------------------------------
 04_2016 03  material design
 
-2) next : https://www.polymer-project.org/docs/elements/material.html
+1) next : https://www.polymer-project.org/docs/elements/material.html
 
