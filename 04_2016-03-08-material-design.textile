@@ -1,0 +1,11 @@
+스터디근황
+-----------
+material design을 하기로함. 이뻐보여서.
+-----------
+참석자
+김재민 :
+방주영 : 
+-----------
+1. material design
+1) 검색후 찾아낸곳 : https://superdevresources.com/material-design-web-ui-frameworks/
+
